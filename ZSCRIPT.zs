@@ -3,6 +3,7 @@ version 4.14
 // Loadout Codes (RefIDs)
 const UZLD_BHG                = "bhg";
 const UZLD_CLAYMORE           = "cly";
+const UZLD_FAMAS              = "fms";
 const UZLD_LANDMINE           = "min";
 
 // Encumbrance/Bulk Constants
@@ -13,6 +14,7 @@ const ENC_LANDMINE            = 16;
 // Weapons
 #include "zscript/undeadzeratul/weapons/black-hole-generator/BlackHoleGenerator.zs"
 #include "zscript/undeadzeratul/weapons/claymore-mines/ClaymoreMines.zs"
+// #include "zscript/undeadzeratul/weapons/famas/FAMAS.zs"
 #include "zscript/undeadzeratul/weapons/land-mines/LandMines.zs"
 #include "zscript/undeadzeratul/weapons/spas-12/SPAS-12.zs"
 
