@@ -22,6 +22,13 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Press `[USE]` near claymore to pick up & deactivate it.
 - Can be shot in a pinch.
 
+## FA-MAS
+
+![famas](./sprites/famas/FMSPB0.png)
+
+- Loadout Code: `fms`
+- TBD
+
 ## Land Mines
 ![land-mine](./sprites/land-mines/MINEA0.png)
 
@@ -71,6 +78,11 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Sounds: 3D Realms,
   - CLAYARMD: [insanity54](https://freesound.org/people/insanity54/sounds/349662/)
 - Sprites: Id Software, TNTTeam, Captain Toenail
+
+### FA-MAS
+- Code: Undead_Zeratul
+- Sounds: TBD
+- Sprites: Sonik.O (HUD Sprites), REVOKE-33 (Pickup Sprite, Muzzle Flash), Cardboard Marty (Hands)
 
 ### Land Mines
 - Code: Gothic, Undead_Zeratul
