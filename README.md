@@ -22,6 +22,12 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Press `[USE]` near claymore to pick up & deactivate it.
 - Can be shot in a pinch.
 
+## Demon-Tech Rifle
+![demontech-rifle](./sprites/demontech-rifle/DTRPA0.png)
+
+- Loadout Code: `dtr`
+- TBD
+
 ## Land Mines
 ![land-mine](./sprites/land-mines/MINEA0.png)
 
@@ -42,9 +48,9 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
       - 1 -> Buckshot
       - 2 -> Slugs
       - 3 -> Flechettes
-    - 4 -> Explosive Slugs
-    - 5 -> Less-Lethal Buckshot
-    - 6 -> Flares
+      - 4 -> Explosive Slugs
+      - 5 -> Less-Lethal Buckshot
+      - 6 -> Flares
 - Press `[FIRE]` to fire the round in the chamber.
 - Press `[ALTFIRE]` to pump the shotgun.
   - While holding `[ALTFIRE]` and the rack is pumped:
@@ -72,10 +78,20 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
   - CLAYARMD: [insanity54](https://freesound.org/people/insanity54/sounds/349662/)
 - Sprites: Id Software, TNTTeam, Captain Toenail
 
+### Demon-Tech Rifle
+- Code: Undead_Zeratul
+- Sounds: TBD
+- Sprites: Mike12
+
 ### Land Mines
 - Code: Gothic, Undead_Zeratul
 - Sounds: LucasArts (Dark Forces), id Software (Quake 2)
 - Sprites: LucasArts (Dark Forces), Gothic
+
+### Power Fist
+- Code: Undead_Zeratul
+- Sounds: TBD
+- Sprites: Banjo Software (HACX), TheDoomedArchvile
 
 ### SPAS-12
 - Code: Matt, Undead_Zeratul

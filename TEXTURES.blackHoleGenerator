@@ -93,7 +93,7 @@ Sprite "BHGGH0", 152, 91
 Sprite "BHGFA0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -190, -96
+	Patch "BLACK HO", -190, 0
 	{
 		Style Overlay
 	}
@@ -102,7 +102,7 @@ Sprite "BHGFA0", 152, 91
 Sprite "BHGFB0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -380, -96
+	Patch "BLACK HO", -380, 0
 	{
 		Style Overlay
 	}
@@ -111,7 +111,7 @@ Sprite "BHGFB0", 152, 91
 Sprite "BHGFC0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -570, -96
+	Patch "BLACK HO", -570, 0
 	{
 		Style Overlay
 	}
@@ -120,7 +120,7 @@ Sprite "BHGFC0", 152, 91
 Sprite "BHGFD0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -760, -96
+	Patch "BLACK HO", -760, 0
 	{
 		Style Overlay
 	}
@@ -129,7 +129,7 @@ Sprite "BHGFD0", 152, 91
 Sprite "BHGFE0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -950, -96
+	Patch "BLACK HO", -950, 0
 	{
 		Style Overlay
 	}
@@ -138,7 +138,7 @@ Sprite "BHGFE0", 152, 91
 Sprite "BHGFF0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -1140, -96
+	Patch "BLACK HO", -1140, 0
 	{
 		Alpha 0.00
 		Style Overlay
@@ -148,7 +148,7 @@ Sprite "BHGFF0", 152, 91
 Sprite "BHGFG0", 152, 91
 {
 	Offset -84, -91
-	Patch "BLACK HO", -1330, -96
+	Patch "BLACK HO", -1330, 0
 	{
 		Style Overlay
 	}
