@@ -32,6 +32,12 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Press `[USE]` **while crouching** near active land mine to pick up & deactivate land mine.
 - Can be shot in a pinch.  Careful, may get cought in the cross-fire!
 
+## Power Fist
+![power-fist](./sprites/power-fist/IMPAK0.png)
+
+- Loadout Code: `pwf`
+- TBD
+
 ## SPAS-12
 ![spas-12](./sprites/spas-12/SPSPA0.png)
 
@@ -42,9 +48,9 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
       - 1 -> Buckshot
       - 2 -> Slugs
       - 3 -> Flechettes
-    - 4 -> Explosive Slugs
-    - 5 -> Less-Lethal Buckshot
-    - 6 -> Flares
+      - 4 -> Explosive Slugs
+      - 5 -> Less-Lethal Buckshot
+      - 6 -> Flares
 - Press `[FIRE]` to fire the round in the chamber.
 - Press `[ALTFIRE]` to pump the shotgun.
   - While holding `[ALTFIRE]` and the rack is pumped:
@@ -76,6 +82,11 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Code: Gothic, Undead_Zeratul
 - Sounds: LucasArts (Dark Forces), id Software (Quake 2)
 - Sprites: LucasArts (Dark Forces), Gothic
+
+### Power Fist
+- Code: Undead_Zeratul
+- Sounds: TBD
+- Sprites: Banjo Software (HACX), TheDoomedArchvile
 
 ### SPAS-12
 - Code: Matt, Undead_Zeratul
