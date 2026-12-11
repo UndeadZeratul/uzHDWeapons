@@ -22,6 +22,12 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Press `[USE]` near claymore to pick up & deactivate it.
 - Can be shot in a pinch.
 
+## Demon BFG
+![demon-bfg](./sprites/dbfg/DBFGPA0.png)
+
+- Loadout Code: `dfg`
+- TBD
+
 ## Land Mines
 ![land-mine](./sprites/land-mines/MINEA0.png)
 
@@ -71,6 +77,11 @@ Requires [HDCoreLib](https://github.com/HDest-Community/hdest-core-lib).
 - Sounds: 3D Realms,
   - CLAYARMD: [insanity54](https://freesound.org/people/insanity54/sounds/349662/)
 - Sprites: Id Software, TNTTeam, Captain Toenail
+
+### Demon BFG
+- Code: Undead_Zeratul
+- Sounds: TBD
+- Sprites: Monolith, Running with Scissors, DrDoctor, Midway, Sgt. Shivers, Craneo
 
 ### Land Mines
 - Code: Gothic, Undead_Zeratul
